@@ -196,3 +196,24 @@
 2026-12-17 16:31:07 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
 2026-12-17 16:31:09 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
 2026-12-17 16:31:10 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 16:33:39 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 16:33:39 [[32minfo[39m]: GET /api/v1/households
+2026-12-17 16:33:39 [[32minfo[39m]: Socket connected: J58egszxaSZkqL8QAAAC
+2026-12-17 20:29:30 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 20:29:30 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 20:29:30 [[32minfo[39m]: POST /api/v1/bills/pay
+2026-12-17 20:29:30 [[32minfo[39m]: POST /api/v1/bills/pay
+2026-12-17 20:29:30 [[32minfo[39m]: GET /api/v1/health
+2026-12-17 20:29:30 [[32minfo[39m]: GET /api/v1/health
+2026-12-17 20:30:19 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 20:30:19 [[32minfo[39m]: POST /api/v1/bills/pay
+2026-12-17 20:30:19 [[32minfo[39m]: GET /api/v1/health
+2026-12-17 20:31:04 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 20:31:04 [[32minfo[39m]: POST /api/v1/bills/pay
+2026-12-17 20:31:05 [[32minfo[39m]: GET /api/v1/health
+2026-12-17 20:35:26 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 20:35:26 [[32minfo[39m]: POST /api/v1/bills/pay
+2026-12-17 20:35:27 [[32minfo[39m]: GET /api/v1/health
+2026-12-17 20:38:47 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 20:38:47 [[32minfo[39m]: POST /api/v1/bills/pay
+2026-12-17 20:38:48 [[32minfo[39m]: GET /api/v1/health

@@ -1,9 +1,23 @@
 import { render, screen } from '@testing-library/react'
+import { Provider } from 'react-redux'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
-import { beforeEach, describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { ThemeProvider } from '../app/ThemeProvider'
+import { store } from '../app/store'
 import AppLayout from './AppLayout'
 import HomePage from '../pages/HomePage'
+
+vi.mock('../services/api', async (importOriginal) => {
+  const actual = await importOriginal()
+  return {
+    ...actual,
+    useGetHouseholdsQuery: () => ({ data: [], isLoading: false }),
+    useGetHouseholdQuery: () => ({ data: undefined }),
+    useGetBillsQuery: () => ({ data: [] }),
+    useGetPaymentsQuery: () => ({ data: [] }),
+    useGetReportQuery: () => ({ data: undefined }),
+  }
+})
 
 describe('application shell', () => {
   beforeEach(() => localStorage.clear())
@@ -11,17 +25,19 @@ describe('application shell', () => {
   it('renders the overview inside the responsive navigation shell', () => {
     render(
       <MemoryRouter initialEntries={['/']} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
-        <ThemeProvider>
-          <Routes>
-            <Route element={<AppLayout />}>
-              <Route index element={<HomePage />} />
-            </Route>
-          </Routes>
-        </ThemeProvider>
+        <Provider store={store}>
+          <ThemeProvider>
+            <Routes>
+              <Route element={<AppLayout />}>
+                <Route index element={<HomePage />} />
+              </Route>
+            </Routes>
+          </ThemeProvider>
+        </Provider>
       </MemoryRouter>,
     )
 
-    expect(screen.getByRole('heading', { name: /good morning, jordan/i })).toBeInTheDocument()
+    expect(screen.getByText('Household bills, made simple')).toBeInTheDocument()
     expect(screen.getByRole('navigation', { name: /main navigation/i })).toBeInTheDocument()
     expect(screen.getByRole('navigation', { name: /mobile navigation/i })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /switch to dark theme/i })).toBeInTheDocument()
