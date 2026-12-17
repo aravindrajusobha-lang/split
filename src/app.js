@@ -25,6 +25,13 @@ app.use((req, res, next) => {
   next();
 });
 
+app.get('/', (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: 'Smart Split API is running successfully 🚀',
+  });
+});
+
 // Mount API routes
 app.use('/api/v1', routes);
 
