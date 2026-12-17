@@ -1,7 +1,8 @@
+const path = require('path');
 const dotenv = require('dotenv');
-dotenv.config({ path: '.env' });
+dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 
-const required = ['PORT', 'MONGO_URI', 'JWT_SECRET'];
+const required = ['MONGO_URI', 'JWT_SECRET'];
 required.forEach(key => {
   if (!process.env[key]) {
     throw new Error(`Missing required env var: ${key}`);

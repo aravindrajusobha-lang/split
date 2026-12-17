@@ -2,7 +2,9 @@ import { createSlice } from '@reduxjs/toolkit'
 
 const preferencesSlice = createSlice({
   name: 'preferences',
-  initialState: { activeHouseholdId: null },
+  initialState: {
+    activeHouseholdId: typeof localStorage === 'undefined' ? null : localStorage.getItem('smart-split-household-id'),
+  },
   reducers: {
     setActiveHousehold(state, action) { state.activeHouseholdId = action.payload },
   },

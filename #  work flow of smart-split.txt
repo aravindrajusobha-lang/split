@@ -1,0 +1,57 @@
+#  work flow of smart-split:
+
+
+## What the app currently does
+
+**Smart Split is currently a dashboard prototype, not a fully connected bill-splitting product.** The home page displays a household balance, bill totals, upcoming bills, and activity, but those values are hard-coded in `HomePage.jsx`.
+
+The sidebar shows **Overview, Household, Bills, Payments, and Reports**, but the router only implements the overview. `/dashboard` redirects to `/`; clicking the other navigation links leads to the not-found page. Several dashboard buttons—such as **Pay my share** and **Connect an account**—are visual controls without working actions. See `AppLayout.jsx` and `routes/index.jsx`.
+
+### What works now
+
+- **Dashboard display:** Renders the overview and its sample data.
+- **Theme switch:** Toggles light/dark mode and saves the choice in browser `localStorage` through `ThemeProvider.jsx`.
+- **Responsive navigation and layout:** The layout adapts for smaller screens, though the links still point to unimplemented pages.
+- **Health-check API:** `GET /api/v1/health` returns server status and uptime; there is a test for it in `health.test.js`.
+
+### What is *not* real-time yet
+
+Despite the project’s name and Socket.IO dependency, **bill, payment, and household updates are not currently real-time**. The server accepts Socket.IO connections, but its event handlers are placeholders; the frontend does not connect to Socket.IO or subscribe to events. There is also no polling or working data-fetching flow to refresh the dashboard automatically. See `server.js` and `sockets/index.js`.
+
+## Technologies and how they fit together
+
+| Area | Technologies | Current role |
+|---|---|---|
+| Frontend | React, Vite | Builds and serves the single-page web interface. |
+| Styling and icons | Tailwind CSS, Lucide React | Styles the dashboard and provides its icons. |
+| Navigation and state | React Router, Redux Toolkit | Provides route setup and a Redux store. The household preference state and API layer exist, but the dashboard does not use them to load live data. |
+| API layer | RTK Query | An API object is configured in `api.js`, but no endpoints are defined. Its base URL is hard-coded to a hosted server. |
+| Mocking and tests | MSW, Vitest, Testing Library; Jest and Supertest | MSW defines a mock health response; tests cover parts of the client and the backend health endpoint. |
+| Backend | Node.js, Express | Runs the API. At present, the only application route is the health check in `routes/index.js`. |
+| Backend middleware | Helmet, CORS, rate limiting, Mongo sanitization | Applies security-related headers, request handling, and rate limits in `app.js`. |
+| Realtime and persistence scaffolding | Socket.IO, Mongoose | Dependencies and placeholder setup are present, but realtime product events and database-backed features are not wired into the running application. |
+
+The project also declares packages for authentication, validation, and payments—such as JWT, bcrypt, Joi, and Stripe configuration—but the current routes do not implement login, bill splitting, or payment processing. The database connection code is in `db.js`, but it is not imported by the server’s startup path. Likewise, MSW only defines a mock for the health-check request in `handlers.js`; it does not supply the dashboard’s displayed data.
+
+## Application flow
+
+```mermaid
+flowchart TD
+    A[User opens the web app] --> B[Vite serves the React application]
+    B --> C{Development mode and mocks enabled?}
+    C -->|Yes| D[MSW starts and can mock the health-check request]
+    C -->|No| E[No MSW interception]
+    D --> F[React app mounts with Redux, theme provider, and router]
+    E --> F
+    F --> G[Overview route renders the dashboard]
+    G --> H[Hard-coded sample balances, bills, and activity]
+    G --> I[Theme toggle updates the page and saves preference locally]
+    G --> J[Other sidebar links lead to the not-found page]
+    F -. API layer configured, no feature endpoints.-> K[No live dashboard data flow]
+
+    L[Express server] --> M[GET /api/v1/health]
+    M --> N[Returns server uptime and status]
+    L -. Socket.IO accepts connections; no product events.-> O[No real-time bill or payment updates]
+```
+
+**In short:** the interface and theme toggle work, and the backend health check works. The central bill-splitting workflows—creating households and bills, calculating shares, making payments, and synchronizing updates live—are not implemented yet.

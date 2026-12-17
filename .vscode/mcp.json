@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "setu-docs": {
+      "type": "http",
+      "url": "https://docs.setu.co/api/mcp"
+    }
+  }
+}
