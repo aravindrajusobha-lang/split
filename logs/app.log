@@ -217,3 +217,407 @@
 2026-12-17 20:38:47 [[32minfo[39m]: GET /api/v1/payments/integration-status
 2026-12-17 20:38:47 [[32minfo[39m]: POST /api/v1/bills/pay
 2026-12-17 20:38:48 [[32minfo[39m]: GET /api/v1/health
+2026-12-17 21:19:12 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 21:19:12 [[32minfo[39m]: POST /api/v1/bills/pay
+2026-12-17 21:19:12 [[32minfo[39m]: GET /api/v1/health
+2026-12-17 21:34:21 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-17 21:34:21 [[32minfo[39m]: POST /api/v1/bills/pay
+2026-12-17 21:34:21 [[32minfo[39m]: GET /
+2026-12-17 21:34:21 [[32minfo[39m]: GET /api/v1/health
+2026-12-18 18:40:36 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:40:36 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:40:48 [[32minfo[39m]: Socket connected: XoUuRZeviHJwZobmAAAA
+2026-12-18 18:40:49 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 18:40:49 [[32minfo[39m]: Socket connected: TToZlVL-MX4OITleAAAB
+2026-12-18 18:40:50 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 18:40:50 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 18:40:50 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 18:40:50 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 18:40:54 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 18:42:46 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 18:42:46 [[32minfo[39m]: Socket connected: f2YsUobIzZ0PTvWbAAAC
+2026-12-18 18:42:46 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 18:42:54 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:42:54 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:42:55 [[32minfo[39m]: Socket connected: wtyGmMIGzolqbbvyAAAA
+2026-12-18 18:42:55 [[32minfo[39m]: Socket connected: 1l_qPs1P2hSlbOH5AAAB
+2026-12-18 18:42:57 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:42:57 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:42:57 [[32minfo[39m]: Socket connected: 39I3Tn3KUBTCCzWEAAAA
+2026-12-18 18:42:58 [[32minfo[39m]: Socket connected: VzmZbvE3a06qAVa2AAAB
+2026-12-18 18:43:01 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 18:43:01 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 18:43:01 [[32minfo[39m]: Socket connected: EgMivVpfM_anZInIAAAC
+2026-12-18 18:43:06 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:43:06 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:43:07 [[32minfo[39m]: Socket connected: 2mWKVAwLN0st2mnYAAAA
+2026-12-18 18:43:09 [[32minfo[39m]: Socket connected: 2cd5AOtW7ocRAg0FAAAB
+2026-12-18 18:43:18 [[32minfo[39m]: Socket connected: afGOlA02yf-0bMmuAAAC
+2026-12-18 18:43:21 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 18:43:21 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 18:43:21 [[32minfo[39m]: Socket connected: SC4VIerYFL_x0R02AAAD
+2026-12-18 18:43:38 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:43:38 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:43:38 [[32minfo[39m]: Socket connected: EIfofmf6q8HWY4AUAAAA
+2026-12-18 18:43:39 [[32minfo[39m]: Socket connected: PXLL3o9VIo7rBmBrAAAB
+2026-12-18 18:43:39 [[32minfo[39m]: Socket connected: DCTte1sqyAS6U4K2AAAC
+2026-12-18 18:43:42 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:43:42 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:43:44 [[32minfo[39m]: Socket connected: QgOOVdlnUZJx-W-lAAAA
+2026-12-18 18:43:46 [[32minfo[39m]: Socket connected: WBxAEJH2C_IhXLZCAAAB
+2026-12-18 18:46:33 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 18:46:33 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 18:46:33 [[32minfo[39m]: Socket connected: OKqiAUL-dPadEEF7AAAC
+2026-12-18 18:46:50 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:46:50 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:46:50 [[32minfo[39m]: Socket connected: l288UloHWCXcTjhMAAAA
+2026-12-18 18:46:51 [[32minfo[39m]: Socket connected: UevOxjccMeXEzvjtAAAB
+2026-12-18 18:46:54 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:46:54 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:46:56 [[32minfo[39m]: Socket connected: Jkh4EgYlLdbvNAatAAAA
+2026-12-18 18:46:56 [[32minfo[39m]: Socket connected: Bs-p0JnGv_1jJQ4BAAAB
+2026-12-18 18:52:45 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 18:52:45 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 18:52:45 [[32minfo[39m]: Socket connected: szNJVgEF_JUMgcJjAAAC
+2026-12-18 18:52:52 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:52:52 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:52:56 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:52:56 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:52:58 [[32minfo[39m]: Socket connected: PYdLjwefoQJLj3DXAAAA
+2026-12-18 18:53:00 [[32minfo[39m]: Socket connected: wUCXeJkKEi61pjzxAAAB
+2026-12-18 18:54:44 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 18:54:48 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 18:54:48 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 18:54:48 [[32minfo[39m]: Socket connected: B0org-2hS9xCLZTUAAAC
+2026-12-18 18:54:57 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 18:54:57 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 18:54:57 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 18:58:42 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:58:42 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:58:43 [[32minfo[39m]: Socket connected: AR9MRXsCG-UKSwQtAAAA
+2026-12-18 18:58:54 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:58:54 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:58:56 [[32minfo[39m]: Socket connected: CV9oCPd9lgN6OZ_ZAAAA
+2026-12-18 18:58:58 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:58:58 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:58:58 [[32minfo[39m]: Socket connected: H5i1yl4uAqkvCqQiAAAA
+2026-12-18 18:59:01 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 18:59:01 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 18:59:01 [[32minfo[39m]: Socket connected: xLcAEnhansPb2EsEAAAB
+2026-12-18 18:59:07 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:59:07 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:59:07 [[32minfo[39m]: Socket connected: mwn1XGgmWe-CxFfmAAAA
+2026-12-18 18:59:14 [[32minfo[39m]: MongoDB connected
+2026-12-18 18:59:14 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 18:59:16 [[32minfo[39m]: Socket connected: 1F223CwFllbrkr-dAAAA
+2026-12-18 19:00:09 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:00:09 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:00:09 [[32minfo[39m]: Socket connected: EaABX72Oc8XyYoaDAAAB
+2026-12-18 19:00:13 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:00:13 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:00:13 [[32minfo[39m]: Socket connected: f1EhXxfOiB-CswHFAAAC
+2026-12-18 19:00:14 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:00:14 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:00:14 [[32minfo[39m]: Socket connected: rAtQX16xx7xGaFu1AAAD
+2026-12-18 19:05:08 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:05:08 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:05:09 [[32minfo[39m]: Socket connected: Rotoq_Wx96vCVgQlAAAA
+2026-12-18 19:05:18 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:05:18 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:05:21 [[32minfo[39m]: Socket connected: g2JRDNt_o_r6CA-VAAAA
+2026-12-18 19:05:27 [[32minfo[39m]: Socket connected: YHf_qaT1948Gv_krAAAB
+2026-12-18 19:05:27 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:05:27 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:05:29 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:05:29 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:05:29 [[32minfo[39m]: Socket connected: KLqICHjT-Ioypmz2AAAC
+2026-12-18 19:05:30 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:05:30 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:05:30 [[32minfo[39m]: Socket connected: UBlYWClxA_B8j8psAAAD
+2026-12-18 19:05:31 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:06:01 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:06:01 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:06:01 [[32minfo[39m]: Socket connected: dm2DNucgUXriM44rAAAE
+2026-12-18 19:06:03 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:06:03 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:06:03 [[32minfo[39m]: Socket connected: 7Bs5IvECQV2ZSb1YAAAF
+2026-12-18 19:06:03 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:06:03 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:06:03 [[32minfo[39m]: Socket connected: efCvCVpj89KgPDswAAAG
+2026-12-18 19:06:04 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:06:04 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:06:04 [[32minfo[39m]: Socket connected: 0V3QR0dWnHlzblO0AAAH
+2026-12-18 19:06:05 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 19:06:05 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:06:05 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 19:06:05 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 19:07:58 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:07:58 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 19:08:00 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:08:04 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:08:04 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 19:08:04 [[32minfo[39m]: Socket connected: 2B5h8SU2Gee5NgPlAAAI
+2026-12-18 19:08:04 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 19:08:06 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:08:07 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:08:09 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 19:08:34 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:08:34 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:08:34 [[32minfo[39m]: Socket connected: JPcyhDh-LKfMyHKyAAAA
+2026-12-18 19:08:37 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:08:37 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:08:40 [[32minfo[39m]: Socket connected: k0zYLt4JPd4hqADQAAAA
+2026-12-18 19:08:44 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:08:44 [[32minfo[39m]: Socket connected: K95z659xWDPD3HnuAAAB
+2026-12-18 19:09:16 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:09:16 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:09:17 [[32minfo[39m]: Socket connected: FH-a6KoN2qkl1_kMAAAA
+2026-12-18 19:09:21 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:09:21 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:09:23 [[32minfo[39m]: Socket connected: b-eOAN8xJ5URPESIAAAA
+2026-12-18 19:11:30 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 19:11:32 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:13:51 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 19:17:43 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 19:17:43 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:17:43 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 19:17:46 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 19:17:48 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:21:35 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:21:35 [[32minfo[39m]: Socket connected: qQ-32UH4JyNKkK4qAAAB
+2026-12-18 19:22:10 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:22:10 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:22:11 [[32minfo[39m]: Socket connected: XMxBqr-1a1c5SJR0AAAA
+2026-12-18 19:22:15 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:22:15 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:22:17 [[32minfo[39m]: Socket connected: ZEIfES_m3NGuiJAqAAAA
+2026-12-18 19:22:32 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:22:32 [[32minfo[39m]: Socket connected: GQ6ufoYOK2ddkdvHAAAB
+2026-12-18 19:22:43 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:22:43 [[32minfo[39m]: Socket connected: MdZ9yMSjr90UYsfFAAAC
+2026-12-18 19:22:56 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:23:06 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:23:06 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:23:06 [[32minfo[39m]: Socket connected: BsUwOhJpFEMhEhHQAAAD
+2026-12-18 19:31:16 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:31:19 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 19:31:19 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 19:31:23 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 19:34:23 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:34:23 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:34:23 [[32minfo[39m]: Socket connected: b8pEegC85DeC9jOSAAAE
+2026-12-18 19:34:32 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:34:32 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:34:32 [[32minfo[39m]: Socket connected: 8sGhdJwuE2sw5xaXAAAF
+2026-12-18 19:34:39 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:34:39 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:34:42 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:34:42 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:34:42 [[32minfo[39m]: Socket connected: UAIWn78dSAl1o_2lAAAA
+2026-12-18 19:34:44 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:34:44 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:34:44 [[32minfo[39m]: Socket connected: 3MdUjFwyVS7oQrUqAAAB
+2026-12-18 19:34:47 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:34:47 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:34:47 [[32minfo[39m]: Socket connected: Arqzgwv0F_T0QNmJAAAC
+2026-12-18 19:34:58 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:34:58 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:34:58 [[32minfo[39m]: Socket connected: laGF8KaBAItuzUC2AAAA
+2026-12-18 19:35:34 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:35:35 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 19:35:35 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 19:40:52 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:40:52 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:40:53 [[32minfo[39m]: Socket connected: yXo08s-LvoRw_X9ZAAAB
+2026-12-18 19:41:10 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:41:10 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:41:10 [[32minfo[39m]: Socket connected: 3iR-BzH3WCQCe4FVAAAC
+2026-12-18 19:41:21 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:41:21 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:41:21 [[32minfo[39m]: Socket connected: bYLyP6DsOxnYCgIkAAAA
+2026-12-18 19:41:24 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:41:24 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:41:24 [[32minfo[39m]: Socket connected: Sk7q6C9ENRK1wn8YAAAA
+2026-12-18 19:41:39 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:41:39 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:41:39 [[32minfo[39m]: Socket connected: xVdrv4W_3wx5cyU_AAAB
+2026-12-18 19:44:45 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:44:45 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:44:46 [[32minfo[39m]: Socket connected: b9i51bt9yOjGJ7n1AAAA
+2026-12-18 19:44:49 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:44:56 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:44:56 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:44:59 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:44:59 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:45:01 [[32minfo[39m]: Socket connected: psb0HFKwqXaOfgB0AAAA
+2026-12-18 19:51:35 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:51:35 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:51:35 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 19:51:35 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 19:51:35 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 19:51:39 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:51:39 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:51:39 [[32minfo[39m]: Socket connected: 6kihFiOY1K9_4uDcAAAA
+2026-12-18 19:52:06 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:52:06 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 19:52:06 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:52:06 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 19:52:06 [[32minfo[39m]: Socket connected: NDJJIztu_AqTy7thAAAB
+2026-12-18 19:52:07 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 19:52:19 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:52:19 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:52:19 [[32minfo[39m]: Socket connected: CVEJbH0Hi-Ok7QHcAAAA
+2026-12-18 19:52:22 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:52:22 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:52:22 [[32minfo[39m]: Socket connected: uwKzYv38nRHD5B-bAAAA
+2026-12-18 19:52:45 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 19:55:53 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:55:53 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:55:57 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:55:57 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:55:58 [[32minfo[39m]: Socket connected: KANLQGUsU2uJGSn0AAAA
+2026-12-18 19:56:01 [[32minfo[39m]: MongoDB connected
+2026-12-18 19:56:01 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 19:56:01 [[32minfo[39m]: Socket connected: r_t55sbpvkOrm59HAAAA
+2026-12-18 19:57:02 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 19:57:03 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 19:57:06 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 20:09:18 [[32minfo[39m]: MongoDB connected
+2026-12-18 20:09:18 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 20:09:18 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 20:09:18 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 20:09:19 [[32minfo[39m]: Socket connected: LEpd44MiqmebeIiHAAAA
+2026-12-18 20:11:26 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 20:11:27 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 20:11:27 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 20:11:27 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 20:14:35 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 20:14:35 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 20:14:36 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 20:16:30 [[32minfo[39m]: MongoDB connected
+2026-12-18 20:16:30 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 20:16:31 [[32minfo[39m]: Socket connected: pnvh2K3VYUIg8a8uAAAA
+2026-12-18 20:18:41 [[32minfo[39m]: MongoDB connected
+2026-12-18 20:18:41 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 20:18:42 [[32minfo[39m]: Socket connected: xSju1-nf-MNhtTfzAAAA
+2026-12-18 20:20:51 [[32minfo[39m]: MongoDB connected
+2026-12-18 20:20:51 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 20:20:53 [[32minfo[39m]: Socket connected: B9k7DfTTABgFiO55AAAA
+2026-12-18 20:42:24 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 20:42:38 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 20:42:38 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 20:44:39 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 20:44:39 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 20:44:39 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 20:44:39 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 20:44:54 [[32minfo[39m]: MongoDB connected
+2026-12-18 20:44:54 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 20:44:54 [[32minfo[39m]: Socket connected: MWwu4OOXfFyL_Y8DAAAA
+2026-12-18 20:50:05 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 20:50:05 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 20:50:05 [[32minfo[39m]: Socket connected: YZJlqi2_uT2N1iPeAAAB
+2026-12-18 20:51:51 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 20:52:56 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 20:52:56 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 20:52:57 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 20:52:57 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 20:55:10 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 20:55:10 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 20:57:09 [[32minfo[39m]: MongoDB connected
+2026-12-18 20:57:09 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 20:57:11 [[32minfo[39m]: Socket connected: 7i44UUV9bqS0ez2aAAAA
+2026-12-18 20:57:13 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 20:57:13 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 20:57:13 [[32minfo[39m]: Socket connected: Zesn6fO1w4Mqv5cmAAAB
+2026-12-18 20:57:13 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 20:57:13 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 20:57:13 [[32minfo[39m]: Socket connected: 9wVqzInHC4Lgz4Z9AAAC
+2026-12-18 20:57:13 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 20:57:13 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 20:57:13 [[32minfo[39m]: Socket connected: k_HJdvRw9dHzHiipAAAD
+2026-12-18 20:58:12 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 20:58:12 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 20:58:12 [[32minfo[39m]: Socket connected: aNwjkY02rFJTe4HxAAAE
+2026-12-18 21:00:50 [[32minfo[39m]: MongoDB connected
+2026-12-18 21:00:50 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 21:00:53 [[32minfo[39m]: Socket connected: 3VCmS1mVtkQtbZmVAAAA
+2026-12-18 21:00:59 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:00:59 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:00:59 [[32minfo[39m]: Socket connected: QVJICVwH1N8kvwhuAAAB
+2026-12-18 21:02:48 [[32minfo[39m]: MongoDB connected
+2026-12-18 21:02:48 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 21:02:50 [[32minfo[39m]: Socket connected: 6hFsztf3Lg3RD3yUAAAA
+2026-12-18 21:02:57 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:02:57 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:02:57 [[32minfo[39m]: Socket connected: B1UgVqElm4AWUFE3AAAB
+2026-12-18 21:05:27 [[32minfo[39m]: MongoDB connected
+2026-12-18 21:05:27 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 21:05:29 [[32minfo[39m]: Socket connected: YJzKk069vts32GgdAAAA
+2026-12-18 21:05:40 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:05:40 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:05:40 [[32minfo[39m]: Socket connected: KeGjxbDzt2HKf8S3AAAB
+2026-12-18 21:07:26 [[32minfo[39m]: MongoDB connected
+2026-12-18 21:07:26 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 21:07:28 [[32minfo[39m]: Socket connected: _3X800J3zSbFcno1AAAA
+2026-12-18 21:07:37 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:07:37 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:07:37 [[32minfo[39m]: Socket connected: 31up6Q26aqvb2QMmAAAB
+2026-12-18 21:10:49 [[32minfo[39m]: MongoDB connected
+2026-12-18 21:10:49 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 21:10:52 [[32minfo[39m]: Socket connected: YlXh_iRaPlLbWPzCAAAA
+2026-12-18 21:11:05 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:11:05 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:11:05 [[32minfo[39m]: Socket connected: CU31DIoOMUv9Jzz6AAAB
+2026-12-18 21:12:06 [[32minfo[39m]: MongoDB connected
+2026-12-18 21:12:06 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 21:12:07 [[32minfo[39m]: Socket connected: uEdCnfOoN0w8JtyjAAAA
+2026-12-18 21:12:16 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:12:16 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:12:16 [[32minfo[39m]: Socket connected: rXfunjt80Cb-5NoZAAAB
+2026-12-18 21:13:52 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 21:14:05 [[32minfo[39m]: MongoDB connected
+2026-12-18 21:14:05 [[32minfo[39m]: Server listening on port 5000
+2026-12-18 21:14:10 [[32minfo[39m]: Socket connected: oCfyLA8uKbpAydBQAAAA
+2026-12-18 21:14:16 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:14:16 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:14:16 [[32minfo[39m]: Socket connected: cU9Gu4P5ZPoYAm5-AAAB
+2026-12-18 21:14:33 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 21:14:54 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 21:14:54 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 21:15:01 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 21:18:01 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:18:01 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:18:01 [[32minfo[39m]: Socket connected: MmUEX2jpANbvg04EAAAC
+2026-12-18 21:18:01 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:18:01 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:18:01 [[32minfo[39m]: Socket connected: msb4TpChTM2cbCTbAAAD
+2026-12-18 21:18:01 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:18:01 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:18:01 [[32minfo[39m]: Socket connected: e06IiQIjDFdrQXKTAAAE
+2026-12-18 21:18:02 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:18:02 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:18:02 [[32minfo[39m]: Socket connected: HeU0S48ZZo0F8F8LAAAF
+2026-12-18 21:18:04 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:18:04 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:18:04 [[32minfo[39m]: Socket connected: 6nrL1FMir-CHCw0RAAAG
+2026-12-18 21:18:04 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:18:04 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:18:04 [[32minfo[39m]: Socket connected: D9rsy6m6X4SYLVelAAAH
+2026-12-18 21:18:04 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:18:04 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:18:04 [[32minfo[39m]: Socket connected: 46U9J37eajm16Wn6AAAI
+2026-12-18 21:18:04 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:18:04 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:18:04 [[32minfo[39m]: Socket connected: MKv5iI5wwR4zhSTMAAAJ
+2026-12-18 21:18:06 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 21:18:07 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa
+2026-12-18 21:18:07 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/payments
+2026-12-18 21:18:07 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/reports/summary?memberId=6b23adf22c93d749e1f54fab
+2026-12-18 21:19:21 [[32minfo[39m]: GET /api/v1/households
+2026-12-18 21:19:21 [[32minfo[39m]: Socket connected: S6XRq-f7irHa3f0GAAAK
+2026-12-18 21:19:21 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 21:19:21 [[32minfo[39m]: GET /api/v1/payments/integration-status
+2026-12-18 21:22:55 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 21:28:17 [[32minfo[39m]: GET /api/v1/households/6b23adf22c93d749e1f54faa/bills
+2026-12-18 21:38:08 [[32minfo[39m]: MongoDB connected
+2026-12-18 21:38:08 [[32minfo[39m]: Server listening on port 5000

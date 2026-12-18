@@ -1,16 +1,16 @@
 import { useEffect } from 'react'
-import { NavLink, Outlet } from 'react-router-dom'
+import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useDispatch, useSelector } from 'react-redux'
-import { Bell, ChartNoAxesCombined, CircleDollarSign, CircleHelp, CreditCard, LayoutDashboard, Moon, Settings2, Sun, UsersRound, WalletCards } from 'lucide-react'
+import { Bell, ChartNoAxesCombined, CircleDollarSign, CircleHelp, CreditCard, LayoutDashboard, Moon, Settings2, Sun, UsersRound } from 'lucide-react'
 import { useTheme } from '../app/ThemeProvider'
 import Brand from '../components/Brand'
+import BillAssemblyGraphic from '../components/BillAssemblyGraphic'
 import { setActiveHousehold } from '../features/preferences/slice'
 import { useGetHouseholdsQuery } from '../services/api'
 
 const nav = [
   { label: 'Overview', to: '/', icon: LayoutDashboard },
   { label: 'Household', to: '/household', icon: UsersRound },
-  { label: 'Bills', to: '/bills', icon: WalletCards },
   { label: 'Pay bills', to: '/pay-bills', icon: CircleDollarSign },
   { label: 'Payments', to: '/payments', icon: CreditCard },
   { label: 'Reports', to: '/reports', icon: ChartNoAxesCombined },
@@ -33,6 +33,7 @@ function NavigationLinks({ mobile = false }) {
 }
 
 export default function AppLayout() {
+  const location = useLocation()
   const { theme, toggleTheme } = useTheme()
   const dispatch = useDispatch()
   const activeHouseholdId = useSelector((state) => state.preferences.activeHouseholdId)
@@ -102,6 +103,7 @@ export default function AppLayout() {
           </div>
         </header>
         <main className="mx-auto max-w-[1440px] px-4 pb-24 pt-6 sm:px-8 sm:pt-8 lg:px-10 lg:pb-10">
+          <BillAssemblyGraphic key={location.pathname} />
           <Outlet />
         </main>
       </div>
